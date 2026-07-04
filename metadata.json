@@ -1,0 +1,6 @@
+{
+  "name": "Ansari Teachly",
+  "description": "Complete Educational Platform with Role-based Access, Courses, Payments, Digital Library and Chat System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
